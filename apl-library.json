@@ -3,7 +3,7 @@
  "package": "acachecontrol",
  "version": "1.0.0",
  "title": "مكتبة acachecontrol للغة APL",
- "description": "مكتبة acachecontrol للغة APL. كلمات عربية للغة APL تلف حزمة acachecontrol.",
+ "description": "تخزين مؤقت لطلبات aiohttp بأسماء عربية: ضبط Cache-Control، وحذف المخزون، وتحديثه.",
  "entry": "acachecontrol_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
