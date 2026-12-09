@@ -1,20 +1,20 @@
 {
-  "name": "acachecontrol",
-  "package": "acachecontrol",
-  "version": "1.0.0",
-  "title": "مكتبة acachecontrol — مكتبة acachecontrol للغة APL للغة APL",
-  "description": "مكتبة acachecontrol للغة APL. كلمات عربية للغة APL تلف حزمة acachecontrol.",
-  "entry": "acachecontrol_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "acachecontrol"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "acachecontrol"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-acachecontrol"
+ "name": "acachecontrol",
+ "package": "acachecontrol",
+ "version": "1.0.0",
+ "title": "مكتبة acachecontrol للغة APL",
+ "description": "مكتبة acachecontrol للغة APL. كلمات عربية للغة APL تلف حزمة acachecontrol.",
+ "entry": "acachecontrol_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "acachecontrol"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "acachecontrol"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-acachecontrol"
 }
